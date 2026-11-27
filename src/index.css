@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #0b2c42;
+  --color-navy-deep: #082234;
+  --color-ink: #12324a;
+  --color-brand: #f26b21;
+  --color-brand-dark: #db5a14;
+  --color-cream: #f6f5f2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream font-sans text-ink antialiased;
+}
